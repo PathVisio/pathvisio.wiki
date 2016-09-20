@@ -7,7 +7,7 @@
 
 ***
 
-**Release Notes for PathVisio 3.2.2**
+**Release Notes for [PathVisio 3.2.2](https://github.com/PathVisio/pathvisio/releases/tag/v3.2.2)**
 * May 03 2016: Bug fix release
 
 ***
