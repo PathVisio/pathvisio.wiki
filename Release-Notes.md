@@ -1,4 +1,4 @@
-**Release Notes for PathVisio 3.2.3**
+**Release Notes for [PathVisio 3.2.3](https://github.com/PathVisio/pathvisio/releases/tag/v3.2.3)**
 * September 20 2016: Bug fix release
 * Default font size for data nodes increased
 * New command line argument "wpid" that installs WP plugin if needed and loads defined pathway from WikiPathways
