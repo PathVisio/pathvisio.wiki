@@ -1,8 +1,10 @@
-**PathVisio hackathon**
+**PathVisio hackathon**:
+
 April 11-12, 2018 in Maastricht, NL
 
-**People involved**
-Tina
+**People involved**:
+
+@mkutmon
 
 **Topic list**:
 1. GPML2018 release testing
