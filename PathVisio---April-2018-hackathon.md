@@ -2,9 +2,13 @@
 
 April 11-12, 2018 in Maastricht, NL
 
+***
+
 **People involved**:
 
 [mkutmon](https://github.com/mkutmon)
+
+***
 
 **Topic list**:
 1. GPML2018 release testing
