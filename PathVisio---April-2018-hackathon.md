@@ -2,6 +2,8 @@
 
 April 11-12, 2018 in Maastricht, NL
 
+Please add your name if you want to join the hackathon and additional topics that you would like to propose. 
+
 ***
 
 **People involved**:
@@ -16,4 +18,4 @@ April 11-12, 2018 in Maastricht, NL
 3. New WP basic interaction palette
 4. ...
 
-Please add your name if you want to join the hackathon and additional topics that you would like to propose. 
+
