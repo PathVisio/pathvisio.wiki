@@ -1,6 +1,6 @@
 **PathVisio hackathon**:
 
-April 11-12, 2018 in Maastricht, NL
+April 2018 in Maastricht, NL
 
 Please add your name if you want to join the hackathon and additional topics that you would like to propose. 
 
