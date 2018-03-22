@@ -8,8 +8,7 @@ Please add your name if you want to join the hackathon and additional topics tha
 
 **People involved**:
 
-[mkutmon](https://github.com/mkutmon)
-[egonw](https://github.com/egonw)
+[Tina](https://github.com/mkutmon), [Egon](https://github.com/egonw), [Denise](https://github.com/De)
 
 ***
 
