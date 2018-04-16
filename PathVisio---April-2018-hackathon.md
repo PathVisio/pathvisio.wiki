@@ -1,6 +1,6 @@
 **PathVisio hackathon**:
 
-17-18 April 2018 in Maastricht, NL
+24-25 April 2018 in Maastricht, NL
 
 Please add your name if you want to join the hackathon and additional topics that you would like to propose. 
 
@@ -17,6 +17,6 @@ Please add your name if you want to join the hackathon and additional topics tha
 2. MIM translocation implementation 
 3. New WP basic interaction palette
 4. Docker image for PathVisioRPC 
-5. ...
+5. href option for Labels in GPML
 
 
