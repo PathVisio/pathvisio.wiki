@@ -21,3 +21,4 @@ Please add your name if you want to join the hackathon and additional topics tha
 6. Installers for desktop application
 7. Maven build system
 8. PNG image export (resolution - see #68)
+9. bug fixes for WP plugin!
