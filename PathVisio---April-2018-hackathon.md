@@ -18,5 +18,6 @@ Please add your name if you want to join the hackathon and additional topics tha
 3. New WP basic interaction palette
 4. Docker image for PathVisioRPC 
 5. href option for Labels in GPML
+6. Installers for desktop application
 
 
