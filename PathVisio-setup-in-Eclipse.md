@@ -61,7 +61,7 @@ Total time: 6 seconds)***
 
 19. You should now be good to go. Start coding and have fun ;)
 
-*** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), notthe Java Runtime Environment (JRE).. For more information see: https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre ) (see example below), please take the following steps:
+*** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
 
 ![image alt text](image_9.png)
 
@@ -71,4 +71,4 @@ Total time: 6 seconds)***
 
 2. Click on "Add…" , then “standard VM” and select the local folder where you have a locally installed JDK version of java. Rebuild the workspace (by clicking Apply in the preference menu again.) and try to rebuild Pathvisio with Ant (step 12).
 
-3. If the above doesn’t work, add the JDK-HOME to your classpath.
+3. If the above doesn’t work, add the JDK-HOME to your classpath. For more information on why to use JDK iso JRE, see: https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre )
