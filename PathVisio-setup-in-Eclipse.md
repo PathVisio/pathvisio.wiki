@@ -1,6 +1,8 @@
+Note: the documentation below was Tested with Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7.
+
 # Building with Ant:
 
-1. Download Eclipse, one of the Java developers versions (Tested with Neon 3, Eclipse IDE for Committers, 32 bit, on Windows ([download](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
+1. Download Eclipse, one of the Java developers versions ([download Neon 3](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
 
     1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8.
 
