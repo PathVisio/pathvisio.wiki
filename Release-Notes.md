@@ -3,6 +3,10 @@
 ***
 
 **Release Notes for [PathVisio 3.3.0](https://github.com/PathVisio/pathvisio/releases/tag/v3.3.0)**
+* BridgeDb update - version 2.2.1
+* Wikidata is now available as database for metabolite annotations
+* User gets asked to fill in pathway title and organism when creating new pathway
+* Updates to the datanode annotation search dialog (position and sortable table)
 
 ***
 
