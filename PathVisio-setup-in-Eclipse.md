@@ -6,7 +6,7 @@ Note: Images will be added later, however the steps below are complete.
 
     1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8.
 
-![image alt text](image_0.png)
+![image](https://user-images.githubusercontent.com/26277832/57802120-9c512580-7755-11e9-8591-46bc3e6b0fc7.png)
 
 2. Either work with the command line, or download Github Desktop ([download](https://desktop.github.com/)).
 
@@ -14,7 +14,7 @@ Note: Images will be added later, however the steps below are complete.
 
 4. In the toolbar, click on FILE/Import/General/"Existing Project into workspace” and click next.
 
-![image alt text](image_1.png)
+![image](https://user-images.githubusercontent.com/26277832/57802182-b25ee600-7755-11e9-803f-b85c0b1f8730.png)
 
 5. Browse to the folder where your local installation of the repository is saved and select it. All folders and files will be shown in the main field of this page. Deselect the Launcher (in Modules folder).
 
@@ -24,25 +24,25 @@ Note: Images will be added later, however the steps below are complete.
 
 8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform. Click on Add.
 
-![image alt text](image_2.png)
+![image](https://user-images.githubusercontent.com/26277832/57802236-cdc9f100-7755-11e9-867f-ad4b3fed1721.png)
 
 9. Select the first option (Nothing, start with an empty target definition), and click next; Choose a name for your target platform, click add, select directory, click next: 
 
-![image alt text](image_3.png)
+![image](https://user-images.githubusercontent.com/26277832/57802292-e5a17500-7755-11e9-9f91-a88a2af0089c.png)
 
 10. Select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see the following change in the Preferences panel:
 
-![image alt text](image_4.png)
+![image](https://user-images.githubusercontent.com/26277832/57802360-0d90d880-7756-11e9-9f4e-f3983ccdb1d0.png)
 
 11. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace.
 
-12. The Package Explorer should now show only one red cross for a folder:
+12. The Package Explorer should now show only one red cross for a folder (aka module):
 
-![image alt text](image_5.png)
+![image](https://user-images.githubusercontent.com/26277832/57802406-24372f80-7756-11e9-885b-2db2e32243b7.png)
 
 13. Select the build.xml file (under org.pathvisio.core), and with right click select Run as/ 1. Ant build.
 
-![image alt text](image_6.png) 
+![image](https://user-images.githubusercontent.com/26277832/57802429-3749ff80-7756-11e9-9161-ff214e73c5f2.png)
 
 14. You should see the output in the Console window (Text: BUILD SUCCESSFUL
 Total time: 6 seconds)***
@@ -51,11 +51,11 @@ Total time: 6 seconds)***
 
 16. In order to see the changes that you made to the code in Pathvisio, you have to create an option to run Pathvisio from your Eclipse code in Eclipse. Click on arrow next to the green run button (See image below), and select Run Configuration...
 
-![image alt text](image_7.png)
+![image](https://user-images.githubusercontent.com/26277832/57802485-56e12800-7756-11e9-8ad5-c63152cab9f4.png)
 
 17. Select OSGi framework, double click.
 
-![image alt text](image_8.png)
+![image](https://user-images.githubusercontent.com/26277832/57802520-711b0600-7756-11e9-8f64-67a4d74d123c.png)
 
 18. Create a name for your run configuration (in the example PathVisioRun), click Apply and then Run.
 
@@ -63,12 +63,12 @@ Total time: 6 seconds)***
 
 *** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
 
-![image alt text](image_9.png)
+![image](https://user-images.githubusercontent.com/26277832/57802548-842dd600-7756-11e9-85ec-c9d9e1e86a93.png)
 
 1. Go to Window → Preferences, and search for Java. One option is called "Installed JREs":
 
-![image alt text](image_10.png)
+![image](https://user-images.githubusercontent.com/26277832/57802623-b0e1ed80-7756-11e9-969f-e70fb82a9e70.png)
 
-2. Click on "Add…" , then “standard VM” and select the local folder where you have a locally installed JDK version of java. Rebuild the workspace (by clicking Apply in the preference menu again.) and try to rebuild Pathvisio with Ant (step 12).
+2. Click on "Add…" , then “standard VM” and select the local folder where you have a locally installed JDK version of java. Rebuild the workspace (by clicking Apply in the preference menu again.) and try to rebuild Pathvisio with Ant (step 13 above).
 
 3. If the above doesn’t work, add the JDK-HOME to your classpath. For more information on why to use JDK iso JRE, see: https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre )
