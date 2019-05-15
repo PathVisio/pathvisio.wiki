@@ -7,7 +7,7 @@
 * Two new templates (reversible reaction, phosphorylation)
 * Improvements in data import dialogs
 * Default species for new pathways set to Homo sapiens
-* Sorting of identifier search result is fixed (correct element is selected) - contributed [larsgw](https://github.com/larsgw)
+* Sorting of identifier search result is fixed (correct element is selected) - contributed by [larsgw](https://github.com/larsgw)
 * Bug fixes
 
 ***
