@@ -1,3 +1,11 @@
+**Release Notes for [PathVisio 3.4.0](https://github.com/PathVisio/pathvisio/releases/tag/v3.4.0)**
+
+***
+
+**Release Notes for [PathVisio 3.3.0](https://github.com/PathVisio/pathvisio/releases/tag/v3.3.0)**
+
+***
+
 **Release Notes for [PathVisio 3.2.4](https://github.com/PathVisio/pathvisio/releases/tag/v3.2.4)**
 * November 24 2016: Bug fix release
 * Increased default WIN_W to support pref panel viewing
