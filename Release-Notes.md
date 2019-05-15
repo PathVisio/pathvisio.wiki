@@ -1,8 +1,19 @@
 **Release Notes for [PathVisio 3.4.0](https://github.com/PathVisio/pathvisio/releases/tag/v3.4.0)**
+* [...]: Minor release
+* BridgeDb update - version 2.3.1
+* New interaction type in panel - mim-translocation
+* Metabolite data node shape changed to rounded rectangle
+* New status bar 
+* Two new templates (reversible reaction, phosphorylation)
+* Improvements in data import dialogs
+* Default species for new pathways set to Homo sapiens
+* Sorting of identifier search result is fixed (correct element is selected) - contributed [larsgw](https://github.com/larsgw)
+* Bug fixes
 
 ***
 
 **Release Notes for [PathVisio 3.3.0](https://github.com/PathVisio/pathvisio/releases/tag/v3.3.0)**
+* January 22 2018: Minor release
 * BridgeDb update - version 2.2.1
 * Wikidata is now available as database for metabolite annotations
 * User gets asked to fill in pathway title and organism when creating new pathway
