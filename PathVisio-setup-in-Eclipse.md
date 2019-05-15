@@ -1,3 +1,5 @@
+Note: Images will be added later, however the steps below are complete.
+
 # Building with Ant:
 
 1. Download Eclipse, one of the Java developers versions (Tested with Neon 3, Eclipse IDE for Committers, 32 bit, on Windows ([download](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
