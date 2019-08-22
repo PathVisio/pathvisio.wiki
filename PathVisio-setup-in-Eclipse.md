@@ -1,4 +1,6 @@
-Note: the documentation below was Tested with Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7.
+Note: the documentation below was Tested with:
+* Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7.
+* Eclipse IDE, 64 bit, Linux (Ubuntu). [in progress]
 
 # Building with Ant:
 
