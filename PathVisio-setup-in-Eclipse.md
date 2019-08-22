@@ -37,7 +37,7 @@ Note: the documentation below was Tested with:
 
 ![image](https://user-images.githubusercontent.com/26277832/57802360-0d90d880-7756-11e9-9f4e-f3983ccdb1d0.png)
 
-11. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace.
+11. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace (you can track progress in the bottom right corner of Eclipse).
 
 12. The Package Explorer should now show only one red cross for a folder (aka module):
 
