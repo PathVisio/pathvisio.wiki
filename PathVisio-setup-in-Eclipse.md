@@ -23,7 +23,7 @@ Note: the documentation below was Tested with Neon 3, Eclipse IDE for Committers
 ![image](https://user-images.githubusercontent.com/26277832/63519693-af615780-c4f3-11e9-8701-7da9deff14c8.png)
 
 
-8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform. Click on Add.
+8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform. Click on Add. If this window does not contain an option for Plugin Development, please add the required software via Help/"Install New Software" (more details [here](https://marketplace.eclipse.org/content/eclipse-pde-plug-development-environment)).
 
 ![image](https://user-images.githubusercontent.com/26277832/57802236-cdc9f100-7755-11e9-867f-ad4b3fed1721.png)
 
