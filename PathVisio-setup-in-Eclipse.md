@@ -18,9 +18,10 @@ Note: the documentation below was Tested with Neon 3, Eclipse IDE for Committers
 
 7. The different folders from the github repository should now appear on the left in your workspace (under package explorer). Normally, errors will show up at this point.
 
-    1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8.
+    1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8. Click "apply and close"
 
-![image](https://user-images.githubusercontent.com/26277832/57802120-9c512580-7755-11e9-8591-46bc3e6b0fc7.png)
+![image](https://user-images.githubusercontent.com/26277832/63519693-af615780-c4f3-11e9-8701-7da9deff14c8.png)
+
 
 8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform. Click on Add.
 
