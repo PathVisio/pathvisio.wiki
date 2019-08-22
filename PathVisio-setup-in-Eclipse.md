@@ -4,10 +4,6 @@ Note: the documentation below was Tested with Neon 3, Eclipse IDE for Committers
 
 1. Download Eclipse, one of the Java developers versions ([download Neon 3](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
 
-    1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8.
-
-![image](https://user-images.githubusercontent.com/26277832/57802120-9c512580-7755-11e9-8591-46bc3e6b0fc7.png)
-
 2. Either work with the command line, or download Github Desktop ([download](https://desktop.github.com/)).
 
 3. Fork the Pathvisio github repository to your own account, click on "Clone or Download" (green button), and then on “Open in Desktop”.
@@ -21,6 +17,10 @@ Note: the documentation below was Tested with Neon 3, Eclipse IDE for Committers
 6. Click on finish.
 
 7. The different folders from the github repository should now appear on the left in your workspace (under package explorer). Normally, errors will show up at this point.
+
+    1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8.
+
+![image](https://user-images.githubusercontent.com/26277832/57802120-9c512580-7755-11e9-8591-46bc3e6b0fc7.png)
 
 8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform. Click on Add.
 
