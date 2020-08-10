@@ -2,6 +2,8 @@ Note: the documentation below was Tested with:
 * Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7.
 * Eclipse IDE (2019-03), 64 bit, Linux (Ubuntu). 
 
+Note: items with a *** have a "Q&A" section at the bottom of this page.
+
 # Building with Ant:
 
 1. Download Eclipse, one of the Java developers versions ([download Neon 3](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
@@ -25,7 +27,7 @@ Note: the documentation below was Tested with:
 ![image](https://user-images.githubusercontent.com/26277832/63519693-af615780-c4f3-11e9-8701-7da9deff14c8.png)
 
 
-8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform. Click on Add. If this window does not contain an option for Plugin Development, please add the required software via Help/"Install New Software" (more details [here](https://marketplace.eclipse.org/content/eclipse-pde-plug-development-environment)).
+8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform***. Click on Add. If this window does not contain an option for Plugin Development, please add the required software via Help/"Install New Software" (more details [here](https://marketplace.eclipse.org/content/eclipse-pde-plug-development-environment)).
 
 ![image](https://user-images.githubusercontent.com/26277832/57802236-cdc9f100-7755-11e9-867f-ad4b3fed1721.png)
 
@@ -63,6 +65,10 @@ Total time: 6 seconds)***
 18. Create a name for your run configuration (in the example PathVisioRun), click Apply and then Run.
 
 19. You should now be good to go. Start coding and have fun ;)
+
+*** If you are missing the 
+
+
 
 *** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
 
