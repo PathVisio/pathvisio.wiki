@@ -66,8 +66,10 @@ Total time: 6 seconds)***
 
 19. You should now be good to go. Start coding and have fun ;)
 
-*** If you are missing the 
+*** If you are missing the Plugin-Development environment, please go to:
+Help/Install software. Click on "all available sites" and search for General Purpose Tools>Eclipse Plug-in Development.
 
+![image](https://user-images.githubusercontent.com/26277832/89783099-a90a2800-db16-11ea-8c9f-a3c11420de30.png)
 
 
 *** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
