@@ -27,7 +27,7 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 ![image](https://user-images.githubusercontent.com/26277832/63519693-af615780-c4f3-11e9-8701-7da9deff14c8.png)
 
 
-8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform***. Click on Add. If this window does not contain an option for Plugin Development, please add the required software via Help/"Install New Software" (more details [here](https://marketplace.eclipse.org/content/eclipse-pde-plug-development-environment)).
+8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform***. Click on Add.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802236-cdc9f100-7755-11e9-867f-ad4b3fed1721.png)
 
@@ -67,9 +67,11 @@ Total time: 6 seconds)***
 19. You should now be good to go. Start coding and have fun ;)
 
 *** If you are missing the Plugin-Development environment, please go to:
-Help/Install software. Click on "all available sites" and search for General Purpose Tools>Eclipse Plug-in Development.
+Help/Install software. Click on "all available sites" and search for General Purpose Tools>Eclipse Plug-in Development (see image below).
 
 ![image](https://user-images.githubusercontent.com/26277832/89783099-a90a2800-db16-11ea-8c9f-a3c11420de30.png)
+
+Click "Next" a bunch of times, accept the terms, and click finish.
 
 
 *** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
