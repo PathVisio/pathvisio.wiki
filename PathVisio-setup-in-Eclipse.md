@@ -71,7 +71,7 @@ Help/Install software. Click on "all available sites" and search for General Pur
 
 ![image](https://user-images.githubusercontent.com/26277832/89783099-a90a2800-db16-11ea-8c9f-a3c11420de30.png)
 
-Click "Next" a bunch of times, accept the terms, and click finish.
+Click "Next" a bunch of times, accept the terms, and click finish. Restart Eclipse if needed.
 
 
 *** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
