@@ -19,7 +19,9 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802182-b25ee600-7755-11e9-803f-b85c0b1f8730.png)
 
-5. Browse to the folder where your local installation of the repository is saved and select it. All folders and files will be shown in the main field of this page. Deselect the Launcher (in Modules folder).
+5. Browse to the folder where your local installation of the repository is saved (click the "Browse" button) and select the folder; click on "open" to select this folder. Select the option "search for nested projects", now all (sub)folders and files will be shown in the main field of this page. Deselect the Launcher (located in the Modules folder).
+
+![image](https://user-images.githubusercontent.com/26277832/181238095-2d989f6c-b7fe-4e5a-bedd-46875fbbfc70.png)
 
 6. Click on finish.
 
