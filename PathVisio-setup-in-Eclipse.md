@@ -54,7 +54,7 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 ![image](https://user-images.githubusercontent.com/26277832/181240506-2fc6b517-0e47-46d9-a9a9-16b2ea421e94.png)
 
-14. Select the build.xml file (under org.pathvisio.core), and with right click select Run as/ 1. Ant build.
+14. Select the build.xml file (under org.pathvisio.core), and with right click select "Run as/2. Ant build" (Any other number in front of the word 'Ant' should suffice as well).
 
 ![image](https://user-images.githubusercontent.com/26277832/57802429-3749ff80-7756-11e9-9161-ff214e73c5f2.png)
 
