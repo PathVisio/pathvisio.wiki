@@ -1,9 +1,9 @@
 Note: the documentation below was tested for PathVisio 4 with:
-* Eclipse IDE 2022‑06, 64 bit, Linux (Ubuntu)
+* Eclipse IDE 2022‑06, 64 bit, Linux (Ubuntu), Java 11
 
 For PathVisio 3, this documentation was tested on:
-* Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7.
-* Eclipse IDE (2019-03), 64 bit, Linux (Ubuntu). 
+* Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7, Java 8.
+* Eclipse IDE (2019-03), 64 bit, Linux (Ubuntu), Java 8. 
 
 Note: items with a *** have a "Q&A" section at the bottom of this page.
 
@@ -42,7 +42,7 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802292-e5a17500-7755-11e9-9f91-a88a2af0089c.png)
 
-11. Click Browse, and select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see the following change in the Preferences panel:
+11. Click Browse, and select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see*** the following change in the Preferences panel:
 
 ![image](https://user-images.githubusercontent.com/26277832/181239199-29dc806b-846c-4cfd-b6d8-f01e50ed8c55.png)
 
@@ -81,6 +81,11 @@ Help/Install software. Click on "all available sites" and search for General Pur
 Click "Next" a bunch of times, accept the terms, and click finish. Restart Eclipse if needed.
 
 
+*** If you receive the following warning, it is time to update your Eclipse installation (to avoid issues in the future):
+
+![image](https://user-images.githubusercontent.com/26277832/181239470-f27091ae-f44f-448c-8d2f-986c88d25e52.png)
+
+
 *** If the build fails due to the Java version used (NOTE:  PV needs the Java Developer Kit (JDK), not the Java Runtime Environment (JRE)), please take the following steps:
 
 ![image](https://user-images.githubusercontent.com/26277832/57802548-842dd600-7756-11e9-85ec-c9d9e1e86a93.png)
@@ -92,3 +97,5 @@ Click "Next" a bunch of times, accept the terms, and click finish. Restart Eclip
 2. Click on "Add…" , then “standard VM” and select the local folder where you have a locally installed JDK version of java. Rebuild the workspace (by clicking Apply in the preference menu again.) and try to rebuild Pathvisio with Ant (step 13 above).
 
 3. If the above doesn’t work, add the JDK-HOME to your classpath. For more information on why to use JDK iso JRE, see: https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre )
+
+
