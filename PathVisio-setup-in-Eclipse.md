@@ -48,9 +48,11 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 12. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace (you can track progress in the bottom right corner of Eclipse).
 
-13. The Package Explorer should now show only one red cross for a folder (aka module):
+13. The Package Explorer might now show only one red cross for the org.pathvisio.code folder (aka module) (top printscreen), or it will show no errors at all (bottom):
 
 ![image](https://user-images.githubusercontent.com/26277832/57802406-24372f80-7756-11e9-885b-2db2e32243b7.png)
+
+![image](https://user-images.githubusercontent.com/26277832/181240506-2fc6b517-0e47-46d9-a9a9-16b2ea421e94.png)
 
 14. Select the build.xml file (under org.pathvisio.core), and with right click select Run as/ 1. Ant build.
 
