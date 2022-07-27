@@ -30,10 +30,9 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 ![image](https://user-images.githubusercontent.com/26277832/181238241-88c26b6c-2d6c-45a5-a18c-21efaf3076ce.png)
 
 
-8. Change one of the settings for the build.xml file (in the org.pathvisio.core folder), to allow for special characters in Eclipse. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8. Click "apply and close"
+8. To allow for special characters: In Eclipse, navigate to the org.pathvisio.core folder [1] and select the file called build.xml file [2]. Now, with this file selected, use the toolbar to open the properties of this file: "File/Properties". Then, under "Resource/Attribute/Text file encoding" [3], select other, and then UTF-8 (if default detected is not UTF-8). Click "apply and close" [4].
 
-![image](https://user-images.githubusercontent.com/26277832/63519693-af615780-c4f3-11e9-8701-7da9deff14c8.png)
-
+![image](https://user-images.githubusercontent.com/26277832/181239029-7911dcc9-c64e-4efc-8dd4-e04ba292a2d6.png)
 
 9. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform***. Click on Add.
 
