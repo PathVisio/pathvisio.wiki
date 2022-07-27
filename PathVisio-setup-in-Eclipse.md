@@ -42,9 +42,9 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802292-e5a17500-7755-11e9-9f91-a88a2af0089c.png)
 
-11. Select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see the following change in the Preferences panel:
+11. Click Browse, and select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see the following change in the Preferences panel:
 
-![image](https://user-images.githubusercontent.com/26277832/57802360-0d90d880-7756-11e9-9f4e-f3983ccdb1d0.png)
+![image](https://user-images.githubusercontent.com/26277832/181239199-29dc806b-846c-4cfd-b6d8-f01e50ed8c55.png)
 
 12. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace (you can track progress in the bottom right corner of Eclipse).
 
