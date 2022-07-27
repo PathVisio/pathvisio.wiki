@@ -1,4 +1,7 @@
-Note: the documentation below was Tested with:
+Note: the documentation below was tested for PathVisio 4 with:
+* Eclipse IDE 2022‑06, 64 bit, Linux (Ubuntu)
+
+For PathVisio 3, this documentation was tested on:
 * Neon 3, Eclipse IDE for Committers, 32 bit, on Windows 7.
 * Eclipse IDE (2019-03), 64 bit, Linux (Ubuntu). 
 
@@ -6,7 +9,7 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 # Building with Ant:
 
-1. Download Eclipse, one of the Java developers versions ([download Neon 3](https://www.eclipse.org/downloads/packages/eclipse-ide-eclipse-committers/neon3))). ([other versions](https://www.eclipse.org/downloads/packages/release/neon/3))
+1. Download Eclipse, one of the Java developers' versions ([download Eclipse latest version](https://www.eclipse.org/downloads/)). Unzip the folder, and double-click the 'eclipse-inst' icon; select "install Eclipse for Java developer". 
 
 2. Either work with the command line, or download Github Desktop ([download](https://desktop.github.com/)).
 
