@@ -27,49 +27,52 @@ Note: items with a *** have a "Q&A" section at the bottom of this page.
 
 7. The different folders from the github repository should now appear on the left in your workspace (under package explorer). Normally, errors will show up at this point.
 
-    1. In Eclipse, change one of the settings for the build.xml file (in the org.pathvisio.core), to allow for special characters. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8. Click "apply and close"
+![image](https://user-images.githubusercontent.com/26277832/181238241-88c26b6c-2d6c-45a5-a18c-21efaf3076ce.png)
+
+
+8. Change one of the settings for the build.xml file (in the org.pathvisio.core folder), to allow for special characters in Eclipse. This is located in the toolbar under File/Properties. Then, under Resource/Attribute/Text file encoding, select other, and then UTF-8. Click "apply and close"
 
 ![image](https://user-images.githubusercontent.com/26277832/63519693-af615780-c4f3-11e9-8701-7da9deff14c8.png)
 
 
-8. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform***. Click on Add.
+9. In order to set the correct dependencies, you should select a target platform, with the correct library. From the toolbar, select Window/Preferences. In the pop-up menu, click on Plugin Development/Target Platform***. Click on Add.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802236-cdc9f100-7755-11e9-867f-ad4b3fed1721.png)
 
-9. Select the first option (Nothing, start with an empty target definition), and click next; Choose a name for your target platform, click add, select directory, click next: 
+10. Select the first option (Nothing, start with an empty target definition), and click next; Choose a name for your target platform, click add, select directory, click next: 
 
 ![image](https://user-images.githubusercontent.com/26277832/57802292-e5a17500-7755-11e9-9f91-a88a2af0089c.png)
 
-10. Select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see the following change in the Preferences panel:
+11. Select the folder called "lib" from the pathvisio repository (which you installed locally on your computer). Click Finish (2x), after which you should see the following change in the Preferences panel:
 
 ![image](https://user-images.githubusercontent.com/26277832/57802360-0d90d880-7756-11e9-9f4e-f3983ccdb1d0.png)
 
-11. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace (you can track progress in the bottom right corner of Eclipse).
+12. Select the new target platform you created (in the example called Pathvisio), click Apply and then OK. Now Eclipse will build the workspace (you can track progress in the bottom right corner of Eclipse).
 
-12. The Package Explorer should now show only one red cross for a folder (aka module):
+13. The Package Explorer should now show only one red cross for a folder (aka module):
 
 ![image](https://user-images.githubusercontent.com/26277832/57802406-24372f80-7756-11e9-885b-2db2e32243b7.png)
 
-13. Select the build.xml file (under org.pathvisio.core), and with right click select Run as/ 1. Ant build.
+14. Select the build.xml file (under org.pathvisio.core), and with right click select Run as/ 1. Ant build.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802429-3749ff80-7756-11e9-9161-ff214e73c5f2.png)
 
-14. You should see the output in the Console window (Text: BUILD SUCCESSFUL
+15. You should see the output in the Console window (Text: BUILD SUCCESSFUL
 Total time: 6 seconds)***
 
-15. Click on the main folder (org.pathvisio.core) and press F5 to refresh the folder. Now, all the red crosses on the folder should have disappeared.
+16. Click on the main folder (org.pathvisio.core) and press F5 to refresh the folder. Now, all the red crosses on the folder should have disappeared.
 
-16. In order to see the changes that you made to the code in Pathvisio, you have to create an option to run Pathvisio from your Eclipse code in Eclipse. Click on arrow next to the green run button (See image below), and select Run Configuration...
+17. In order to see the changes that you made to the code in Pathvisio, you have to create an option to run Pathvisio from your Eclipse code in Eclipse. Click on arrow next to the green run button (See image below), and select Run Configuration...
 
 ![image](https://user-images.githubusercontent.com/26277832/57802485-56e12800-7756-11e9-8ad5-c63152cab9f4.png)
 
-17. Select OSGi framework, double click.
+18. Select OSGi framework, double click.
 
 ![image](https://user-images.githubusercontent.com/26277832/57802520-711b0600-7756-11e9-8f64-67a4d74d123c.png)
 
-18. Create a name for your run configuration (in the example PathVisioRun), click Apply and then Run.
+19. Create a name for your run configuration (in the example PathVisioRun), click Apply and then Run.
 
-19. You should now be good to go. Start coding and have fun ;)
+20. You should now be good to go. Start coding and have fun ;)
 
 *** If you are missing the Plugin-Development environment, please go to:
 Help/Install software. Click on "all available sites" and search for General Purpose Tools>Eclipse Plug-in Development (see image below).
