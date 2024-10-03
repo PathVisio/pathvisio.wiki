@@ -1,13 +1,12 @@
-**Release Notes for [PathVisio 3.4.0](https://github.com/PathVisio/pathvisio/releases/tag/v3.4.0)**
-* [...]: Minor release
-* BridgeDb update - version 2.3.1
+**Release Notes for [PathVisio 3.4.0-alpha](https://github.com/PathVisio/pathvisio/releases/tag/v3.4.0-alpha)**
+* October 3, 2024: Minor release
+* BridgeDb update - version 3.4
 * New interaction type in panel - mim-translocation
-* Metabolite data node shape changed to rounded rectangle
 * New status bar 
 * Two new templates (reversible reaction, phosphorylation)
 * Improvements in data import dialogs
 * Default species for new pathways set to Homo sapiens
-* Sorting of identifier search result is fixed (correct element is selected) - contributed by [larsgw](https://github.com/larsgw)
+* Sorting of identifiers in search result is fixed (correct element is selected) - contributed by [larsgw](https://github.com/larsgw)
 * Bug fixes
 
 ***
